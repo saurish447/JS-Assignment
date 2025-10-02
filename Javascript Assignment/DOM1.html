@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="demo"></div>
+    <div id="demo1"></div>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus architecto suscipit eius sunt natus
+        exercitationem porro quaerat, repellat fugiat dolor neque non quas nobis ipsam nesciunt repudiandae ipsum amet
+        omnis?</p>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus architecto suscipit eius sunt natus
+        exercitationem porro quaerat, repellat fugiat dolor neque non quas nobis ipsam nesciunt repudiandae ipsum amet
+        omnis?</p>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus architecto suscipit eius sunt natus
+        exercitationem porro quaerat, repellat fugiat dolor neque non quas nobis ipsam nesciunt repudiandae ipsum amet
+        omnis?</p>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus architecto suscipit eius sunt natus
+        exercitationem porro quaerat, repellat fugiat dolor neque non quas nobis ipsam nesciunt repudiandae ipsum amet
+        omnis?</p>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus architecto suscipit eius sunt natus
+        exercitationem porro quaerat, repellat fugiat dolor neque non quas nobis ipsam nesciunt repudiandae ipsum amet
+        omnis?</p>
+    <script>
+        document.getElementById('demo').innerHTML = "hello"
+        document.getElementById('demo1').innerText = "<b>hello</b>"
+        document.getElementById('demo').style.color = 'green'
+        document.getElementById('demo').style.backgroundColor = "purple"
+
+
+        let a = document.getElementsByTagName('p')
+        console.log('a')
+        for (let i = 0; i < a.length; i++) {
+            if (i % 2 == 0) {
+                a[i].style.color = 'yellow'
+            } else{
+                a[i].style.color='green'
+            }
+        }
+    </script>
+</body>
+
+</html>
